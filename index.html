@@ -52,7 +52,6 @@
         body {
             font-family: 'DynaPuff', cursive;
             background-color: var(--primary-color);
-            background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='8' height='8' viewBox='0 0 8 8'%3E%3Cpath d='M0 0L8 8ZM8 0L0 8Z' stroke-width='0.5' stroke='%23ffffff' stroke-opacity='0.1'/%3E%3C/svg%3E");
             color: var(--text-color);
             display: flex;
             justify-content: center;
@@ -192,29 +191,15 @@
         }
 
         .swiper-pagination-bullet {
-            width: 20px;
-            height: 20px;
-            background: transparent;
+            width: 10px;
+            height: 10px;
+            background-color: var(--pagination-inactive);
             opacity: 1;
-            position: relative;
+            transition: background-color 0.3s ease;
         }
 
-        .swiper-pagination-bullet::before {
-            content: '♥';
-            font-size: 20px;
-            line-height: 1;
-            color: var(--pagination-inactive);
-            position: absolute;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-            transition: all 0.3s ease;
-        }
-
-        .swiper-pagination-bullet-active::before {
-            color: var(--white-ish);
-            text-shadow: 0 0 8px var(--text-color);
-            transform: translate(-50%, -50%) scale(1.4);
+        .swiper-pagination-bullet-active {
+            background-color: var(--white-ish);
         }
 
         footer {
